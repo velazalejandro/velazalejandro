@@ -16,6 +16,7 @@
 - Calidad y seguridad del código: SonarQube
 - Monitorización: Prometheus 📊 y Grafana 📊
 - Gestión de incidencias y proyectos: Jira y herramientas de ticketing
+- Active Directory
 
 ---
 
